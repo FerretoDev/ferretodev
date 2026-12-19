@@ -16,11 +16,11 @@ Hi! I'm Marcos Ferreto Estrada, an undergraduate student in Mathematical Modelin
 class MarcosFerreto():
     
   def __init__(self):
-    self.name = "Marcos Ferreto";
-    self.username = "FerretoDev";
-    self.location = "Costa Rica";
-    self.twitter = "@marcosferretoestrada";
-    self.web = "https://ferreto.dev";
+    self.name = "Marcos Ferreto"
+    self.username = "FerretoDev"
+    self.location = "Costa Rica"
+    self.twitter = "@marcosferretoestrada"
+    self.web = "https://ferreto.dev"
   
   def __str__(self):
     return self.name
@@ -53,7 +53,7 @@ if __name__ == '__main__':
 
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
 
-### 🧰 &nbsp;Version Controll & Tools 
+### 🧰 &nbsp;Version Control & Tools 
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
