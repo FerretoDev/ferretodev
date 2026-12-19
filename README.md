@@ -1,70 +1,57 @@
-<h1 align="center">
-  <b>Marcos Ferreto Estrada</b>
-</h1>
+<h1 align="center">Marcos Ferreto Estrada</h1>
 
-Hi! I'm Marcos Ferreto Estrada, an undergraduate student in Mathematical Modeling living in Costa Rica. I learn by building projects where math, data and software meet.
+<p align="center">
+  Mathematical Modeling student at the University of Costa Rica · applied math, data science & computational science
+</p>
 
-<br>
-
-<p>
-<div align="center">
-  <img src="https://img.shields.io/badge/-Python-98b982?style=for-the-badge&logo=python&logoColor=98b982&labelColor=282828">
-</div>
+<p align="center">
+  <a href="https://ferreto.dev"><img src="https://img.shields.io/badge/ferreto.dev-111111?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/marcos-ferreto/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:marcosferretoestrada@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ```python
-class MarcosFerreto():
-    
-  def __init__(self):
-    self.name = "Marcos Ferreto";
-    self.username = "FerretoDev";
-    self.location = "Costa Rica";
-    self.twitter = "@marcosferretoestrada";
-    self.web = "https://ferreto.dev";
-  
-  def __str__(self):
-    return self.name
+class MarcosFerreto:
+    def __init__(self):
+        self.role = "Mathematical Modeling student @ UCR"
+        self.location = "Costa Rica"
+        self.focus = ["applied math", "data science", "simulation", "backend"]
+        self.stack = ["Python", "SQL", "FastAPI", "Docker"]
+        self.web = "https://ferreto.dev"
 
-if __name__ == '__main__':
-    me = MarcosFerreto()
+    def __str__(self):
+        return "I learn by building projects where math, data and software meet."
+
+
+if __name__ == "__main__":
+    print(MarcosFerreto())
 ```
 
-### 👨🏻‍💻 &nbsp;About Me
+## 🔭 Featured projects
 
-👨‍💻 &nbsp;I'm studying Mathematical Modeling at the University of Costa Rica (UCR), with a focus on applied mathematics, computational science and AI.\
-💡 &nbsp;I'm interested in data science and in how mathematical models and algorithms can solve real problems.\
-🚀 &nbsp;I build projects with Python, FastAPI and Docker, and I run my own self-hosted services.\
-📂 &nbsp;Some of my projects: [Lattice](https://github.com/FerretoDev/Lattice), a grid-based simulation engine; an [e-commerce analytics pipeline](https://github.com/FerretoDev/mo0005-ecommerce-ml) with PostgreSQL and KNIME; and a personal finance app (in development).\
-💻 &nbsp;I use Fedora as my main OS, with Hyprland as my Wayland compositor and Visual Studio Code as my go-to editor.\
-💬 &nbsp;Always up for a good discussion about tech, math, or automation!
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**E-commerce analytics (Olist)**](https://github.com/FerretoDev/mo0005-ecommerce-ml) | CRISP-DM study of 100k orders: do late deliveries hurt ratings and repurchase, and can delays be predicted at checkout? k-means segmentation, delay classifier and an 11-KPI dashboard. | PostgreSQL · Docker · KNIME · Power BI |
+| [**Lattice**](https://github.com/FerretoDev/Lattice) | Chunk-based voxel simulation engine: rule-driven ticks (sand, water), constrained fills, JSON snapshots, web and 3D viewers. | Python · NumPy · FastAPI · PyVista |
+| [**Biblioteca UCR**](https://github.com/FerretoDev/biblioteca-ucr-grecia) | Library management desktop app on hand-written AVL tree, red-black tree and hash table. | Python · Tkinter |
+| [**Theseus Runner**](https://github.com/FerretoDev/coderunner) | Arcade maze game where the enemy hunts you with BFS and speeds up over time. Team project. | Python · Pygame |
+| [**Web Scraper API**](https://github.com/FerretoDev/web_scraper_api_visualization) | FastAPI service that scrapes JavaScript-rendered HTML tables with headless Chrome. | FastAPI · Selenium · Docker |
+| [**nvchad-config**](https://github.com/FerretoDev/nvchad-config) | My Neovim setup for Python development and Obsidian notes, with a one-command installer. | Lua · Neovim |
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
+Currently building a **personal finance platform** (FastAPI, React + TypeScript, PostgreSQL) and running my own self-hosted services.
 
-### 🛠 &nbsp;Tech Stack
+## 🛠 Tools I use
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)&nbsp;
-
-### 🗃 &nbsp;Databases
-
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-
-### 🧰 &nbsp;Version Controll & Tools 
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-![Brave](https://img.shields.io/badge/Brave-FB542B?style=for-the-badge&logo=Brave&logoColor=white)&nbsp;
-
-### 🤝🏻 &nbsp;Connect with Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/marcos-ferreto/"><img src="https://img.shields.io/badge/Marcos%20Ferreto-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:marcosferretoestrada@gmail.com"><img src="https://img.shields.io/badge/-Marcos%20Ferreto-D14836?style=flat&logo=Gmail&logoColor=white"/></a></a>
-</p>
-
-<br>
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
